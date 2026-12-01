@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/get-started", "destination": "/book-a-call", "permanent": true },
+    { "source": "/process", "destination": "/#how-we-work", "permanent": true }
+  ]
+}
