@@ -1306,3 +1306,16 @@ a.post-card:hover{transform:translateY(-5px);border-color:var(--blue)}
 .hero-grid>*{min-width:0}
 .crm-mock{max-width:100%}
 @media (max-width:620px){.crm-cols{grid-template-columns:1fr}.crm-col{min-height:0}}
+
+/* ---------- Interaction effects ---------- */
+.reveal.reveal-left{transform:translateX(-44px)}
+.reveal.reveal-right{transform:translateX(44px)}
+.reveal.reveal-scale{transform:scale(.95)}
+.reveal.reveal-left.visible,.reveal.reveal-right.visible,.reveal.reveal-scale.visible{transform:none}
+.fx-spot{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;z-index:0;border-radius:inherit;
+  background:radial-gradient(420px circle at var(--sx,50%) var(--sy,50%),rgba(36,107,253,.13),transparent 65%)}
+.cta-band .fx-spot,footer .fx-spot,.ind-hero .fx-spot,.pillar-main .fx-spot,.price-card.featured .fx-spot,.ind-first .fx-spot{
+  background:radial-gradient(460px circle at var(--sx,50%) var(--sy,50%),rgba(54,200,240,.16),transparent 65%)}
+.card,.pillar,.price-card,.post-card,.ind-tile,.value-item,.svc-box,.crm-mock,.mv-card,.eco-group{will-change:transform}
+.btn-primary,.btn-ghost,.nav-cta,.fab{will-change:transform}
+@media (hover:none),(prefers-reduced-motion:reduce){.fx-spot{display:none}.reveal.reveal-left,.reveal.reveal-right,.reveal.reveal-scale{transform:none}}
