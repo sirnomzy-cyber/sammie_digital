@@ -1319,3 +1319,52 @@ a.post-card:hover{transform:translateY(-5px);border-color:var(--blue)}
 .card,.pillar,.price-card,.post-card,.ind-tile,.value-item,.svc-box,.crm-mock,.mv-card,.eco-group{will-change:transform}
 .btn-primary,.btn-ghost,.nav-cta,.fab{will-change:transform}
 @media (hover:none),(prefers-reduced-motion:reduce){.fx-spot{display:none}.reveal.reveal-left,.reveal.reveal-right,.reveal.reveal-scale{transform:none}}
+
+/* ==========================================================================
+   NEON ACCENTS: Electric Cyan #00F5D4 and Aqua #00BBF9, used sparingly
+   ========================================================================== */
+:root{--neon:#00F5D4;--aqua:#00BBF9;--grad-neon:linear-gradient(90deg,#246BFD 0%,#00BBF9 55%,#00F5D4 100%);--neon-glow:0 0 0 1px rgba(0,245,212,.55),0 0 26px rgba(0,245,212,.35)}
+/* Headline highlights */
+.hero h1 .accent,.page-header h1 .accent{background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Signals: scroll bar, eyebrow rule, live badge */
+.scroll-progress{background:var(--grad-neon)}
+.eyebrow::before{background:var(--grad-neon);height:2px}
+.hero-badge .dot{background:var(--neon);box-shadow:0 0 0 0 rgba(0,245,212,.6),0 0 10px var(--neon);animation:neon-pulse 2s infinite}
+@keyframes neon-pulse{0%{box-shadow:0 0 0 0 rgba(0,245,212,.55),0 0 10px var(--neon)}70%{box-shadow:0 0 0 9px rgba(0,245,212,0),0 0 10px var(--neon)}100%{box-shadow:0 0 0 0 rgba(0,245,212,0),0 0 10px var(--neon)}}
+/* Primary buttons light up on hover */
+.btn-primary:hover{box-shadow:0 0 0 1px rgba(0,245,212,.6),0 10px 34px -6px rgba(0,187,249,.65),0 0 24px rgba(0,245,212,.35)}
+/* Hero dashboard mock-up */
+.crm-lead.hot{border-color:var(--neon);box-shadow:inset 3px 0 0 var(--neon),0 0 18px rgba(0,245,212,.25)}
+.crm-flow span i{color:var(--aqua)}
+.crm-bar span:first-child{background:var(--neon);box-shadow:0 0 8px var(--neon)}
+.crm-mock{border-color:rgba(0,187,249,.35)}
+/* Flagship pillar, featured price, primary industry: the "look here" items */
+.pillar-main,.price-card.featured,.ind-first,.ind-hero{box-shadow:inset 0 0 0 1px rgba(0,245,212,.45),0 0 40px -8px rgba(0,245,212,.28)}
+.pillar-main>i,.ind-hero-icon{color:var(--neon)}
+.ind-hero-icon{opacity:.35}
+.pillar-main .pillar-tag,.price-card.featured .pillar-tag,.ind-hero .pillar-tag{color:#00F5D4;background:rgba(0,245,212,.12)}
+.pillar-main .card-link,.ind-hero .card-link,.ind-first .card-link{color:var(--neon)}
+.price-card.featured .price b{color:var(--neon);text-shadow:0 0 22px rgba(0,245,212,.45)}
+.price-card.featured .benefit-list li i{color:var(--neon)}
+.price-card.featured .btn-primary{box-shadow:0 0 22px rgba(0,245,212,.35)}
+/* Dark panels and CTA band */
+.cta-band .eyebrow{color:var(--neon)}
+.cta-band .eyebrow::before{background:var(--neon)}
+.cta-band .btn-primary{box-shadow:0 0 0 1px rgba(0,245,212,.5),0 0 30px rgba(0,245,212,.3)}
+.mini-flow b{color:var(--neon)}
+.mini-flow div{border-color:rgba(0,245,212,.22)}
+.sd-main{background:linear-gradient(90deg,#246BFD,#00BBF9);border-color:var(--aqua);box-shadow:0 0 28px rgba(0,187,249,.35)}
+.sd-end{box-shadow:inset 0 0 0 1px rgba(0,245,212,.5),0 0 24px rgba(0,245,212,.25)}
+.fx-spot{background:radial-gradient(420px circle at var(--sx,50%) var(--sy,50%),rgba(0,187,249,.14),transparent 65%)}
+.cta-band .fx-spot,footer .fx-spot,.ind-hero .fx-spot,.pillar-main .fx-spot,.price-card.featured .fx-spot,.ind-first .fx-spot{background:radial-gradient(460px circle at var(--sx,50%) var(--sy,50%),rgba(0,245,212,.2),transparent 65%)}
+/* Interactive hover glow on content cards */
+.card:hover,.pillar:not(.pillar-main):hover,.ind-tile:not(.ind-first):hover,.post-card:hover,.prow:hover{border-color:var(--aqua);box-shadow:0 0 0 1px rgba(0,187,249,.35),0 12px 34px -14px rgba(0,187,249,.45)}
+/* Numbers and stats */
+.hero-stats .num,.stat .num{background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wf-num{color:#0a8fc4}
+/* Footer and dark-mode link highlights */
+footer a:hover{color:var(--neon)}
+.footer-social a:hover{color:var(--neon);border-color:var(--neon);box-shadow:0 0 14px rgba(0,245,212,.35)}
+html[data-theme="dark"] .hero h1 .accent,html[data-theme="dark"] .page-header h1 .accent{background:linear-gradient(90deg,#00BBF9,#00F5D4);-webkit-background-clip:text;background-clip:text}
+html[data-theme="dark"] .card-link,html[data-theme="dark"] .eyebrow{color:var(--aqua)}
+html[data-theme="dark"] .crm-lead.hot,html[data-theme="dark"] .pillar:hover{border-color:var(--neon)}
